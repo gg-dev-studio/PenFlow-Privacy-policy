@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pen Flow Privacy Policy">
+<title>Pen Flow — Privacy Policy</title>
+<style>
+:root {
+  --bg:#f5f7fb; --card:#fff; --text:#273142; --heading:#111827;
+  --muted:#667085; --border:#e4e7ec; --accent:#6757e8; --accent-bg:#f3f1ff;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+.page { width:min(960px,calc(100% - 28px)); margin:auto; padding:36px 0 60px; }
+.policy {
+  background:var(--card); border:1px solid var(--border); border-radius:20px;
+  padding:clamp(28px,5vw,58px); box-shadow:0 12px 40px rgba(16,24,40,.06);
+}
+header { border-bottom:1px solid var(--border); padding-bottom:28px; margin-bottom:30px; }
+h1 { margin:0 0 8px; color:var(--heading); font-size:clamp(30px,5vw,42px); line-height:1.15; letter-spacing:-.02em; }
+.effective { margin:0; color:var(--muted); }
+.notice {
+  margin:24px 0; padding:18px 20px; border:1px solid #ded9ff;
+  border-radius:12px; background:var(--accent-bg);
+}
+.controller {
+  margin:22px 0 34px; padding:18px 20px; background:#fafafa;
+  border:1px solid var(--border); border-radius:12px;
+}
+.controller p { margin:5px 0; }
+section { margin-top:34px; scroll-margin-top:20px; }
+h2 { margin:0 0 12px; color:var(--heading); font-size:22px; line-height:1.35; }
+p { margin:0 0 16px; }
+a { color:var(--accent); }
+.checks {
+  margin-top:42px; padding:22px 24px; border:1px solid var(--border);
+  border-radius:14px; background:#fafafa;
+}
+ul { margin:10px 0 0; padding-left:24px; }
+li { margin:9px 0; }
+footer {
+  margin-top:42px; padding-top:24px; border-top:1px solid var(--border);
+  color:var(--muted); font-size:14px; text-align:center;
+}
+@media(max-width:600px) {
+  .page { width:calc(100% - 16px); padding:8px 0 28px; }
+  .policy { border-radius:14px; padding:24px 18px; }
+  h2 { font-size:20px; } section { margin-top:28px; }
+  .notice,.controller,.checks { padding:16px; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<article class="policy">
+<header>
+<h1>PEN FLOW — PRIVACY POLICY</h1>
+<p class="effective"><strong>Effective date:</strong> 13 August 2026</p>
+</header>
+
+<p>This Privacy Policy explains how Pen Flow collects, uses, stores, and protects information when you use the Pen Flow application. It is based on the current project implementation reviewed for this draft and should be updated whenever the application&#x27;s data practices change.</p>
+
+<div class="notice"><strong>IMPORTANT:</strong> The project source does not identify the legal name/address of the data controller. Replace the placeholders below before publication.</div>
+
+<div class="controller">
+<p><strong>Data Controller / Operator:</strong> [LEGAL ENTITY / OWNER NAME]</p>
+<p><strong>Address:</strong> [FULL ADDRESS]</p>
+<p><strong>Privacy contact:</strong> <a href="mailto:dev.gg.studio+penflow@gmail.com">dev.gg.studio+penflow@gmail.com</a></p>
+</div>
+<section><h2>1. Scope</h2><p>This Policy applies to Pen Flow and its supported web application experience, including guest/local use and authenticated cloud-synchronized use. It does not govern independent third-party websites or services that you access through links or integrations.</p></section>
+<section><h2>2. Information We May Process</h2><p>Depending on how you use Pen Flow, the service may process account information such as your email address, account identifier, display name, avatar URL, authentication provider information, account creation and sign-in information, and other information you choose to provide.</p></section>
+<section><h2>3. Your Notes and User Content</h2><p>Pen Flow is a note-taking application, so the content you intentionally place into the service can include handwriting strokes, drawings, shapes, text blocks, images, PDF-related content, page settings, folders, tags, favorites, pinned notes, timestamps, and other note metadata. This content can be stored locally and, when you are authenticated and cloud synchronization is active, synchronized to the cloud service used by Pen Flow.</p></section>
+<section><h2>4. Local Storage</h2><p>Pen Flow stores application state, notes, settings, and certain interface preferences in browser/device storage so that the application can operate and preserve your work. Examples include notes, folders, settings, sidebar preferences, and per-note zoom preferences. Guest use is primarily local and is described in the application&#x27;s guest/local-storage experience.</p></section>
+<section><h2>5. Authentication and Cloud Storage</h2><p>Authenticated users use Supabase-based authentication and cloud data services. The application stores an authentication session in browser storage through the authentication client and uses the authenticated account to associate cloud notes and folders with that account. Cloud records currently include account identifiers and note/folder data needed to provide synchronization.</p></section>
+<section><h2>6. How We Use Information</h2><p>We may use information to: provide and authenticate access to Pen Flow; store and synchronize your notes and folders; maintain application state and settings; process imports and exports requested by you; provide support and respond to bug reports or feedback; protect the service from abuse, unauthorized access, and security threats; troubleshoot errors; and comply with legal obligations.</p></section>
+<section><h2>7. Error Reporting and Diagnostics</h2><p>The reviewed application contains an error-reporting integration hook that can forward application error information when the hosting/runtime provides the corresponding Lovable event handler. Error context may include technical error details and the page/route involved. The current source does not show a separate analytics platform such as Google Analytics or a dedicated advertising tracker. If additional analytics, crash-reporting, advertising, or telemetry services are enabled in production, this Policy must be updated before those services are activated.</p></section>
+<section><h2>8. Communications</h2><p>Support, bug reports, and feedback can be initiated by email to the Pen Flow support address. If you contact us, we may process the information you include, including your email address, message, attachments, and technical details you choose to provide, for the purpose of responding and improving the service.</p></section>
+<section><h2>9. Third-Party Service Providers</h2><p>Pen Flow relies on third-party providers, including Supabase for authentication and cloud database services and the hosting/runtime environment used to operate the application. Those providers may process information on our behalf or as independent controllers according to their own terms and privacy practices. We do not control third-party privacy practices.</p></section>
+<section><h2>10. Sharing and Disclosure</h2><p>We do not intend to sell your personal information. We may disclose information to service providers needed to operate Pen Flow, when you direct us to do so, to protect users or the service, to comply with law or lawful requests, or in connection with a corporate transaction such as a merger, acquisition, financing, or sale of assets. We do not disclose the contents of your private notes for advertising purposes based on the reviewed application design.</p></section>
+<section><h2>11. Data Retention</h2><p>We retain personal information and cloud-stored User Content for as long as reasonably necessary to provide the service, maintain security, satisfy legal obligations, resolve disputes, and enforce agreements. Local copies can remain on your device/browser until you delete them or clear application/browser storage. Cloud deletion timing can depend on the account and backup systems used by the applicable provider.</p></section>
+<section><h2>12. Your Choices and Rights</h2><p>Depending on your location and applicable law, you may have rights relating to your personal data, which can include access, correction, deletion, portability, restriction, objection, withdrawal of consent where consent is the legal basis, and the ability to complain to a relevant data-protection authority. Requests can be made using the privacy contact above. We may need to verify your identity before fulfilling a request.</p></section>
+<section><h2>13. India — Data Protection</h2><p>For users in India, this Policy is intended to be read consistently with applicable Indian data-protection law, including the Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025, as and when the relevant provisions apply to the operator and processing activity. The Rules were notified in November 2025 and contain a phased commencement schedule, so the operator should confirm the provisions applicable to its actual launch date and business model before publication.</p></section>
+<section><h2>14. European Economic Area / UK and Other Jurisdictions</h2><p>Where privacy laws such as the GDPR or UK GDPR apply, the operator should provide the additional notices, lawful-basis information, transfer disclosures, retention details, and rights mechanisms required for the applicable jurisdiction. This Policy is not intended to waive rights that cannot legally be waived.</p></section>
+<section><h2>15. International Data Transfers</h2><p>Because Pen Flow uses cloud and hosting providers, information may be processed in countries other than the country where you live. Before launch in jurisdictions with specific transfer requirements, the operator should confirm the actual locations and transfer mechanisms used by its production infrastructure and update this Policy accordingly.</p></section>
+<section><h2>16. Security</h2><p>We use reasonable technical and organizational measures appropriate to the nature of the information handled by Pen Flow. The application uses authenticated access controls and Supabase Row Level Security for account-owned notes and folders in the reviewed database configuration. No internet service can guarantee absolute security, so you should also use strong credentials and protect devices on which local copies of your notes are stored.</p></section>
+<section><h2>17. Children</h2><p>Pen Flow is not intended to knowingly collect personal data from children in violation of applicable law. If the service is offered to children or schools, the operator should establish age-appropriate notices, consent mechanisms, and retention/deletion procedures before launch.</p></section>
+<section><h2>18. Account Deletion and Data Deletion</h2><p>The current application provides account-deletion controls that direct users to support rather than performing an immediate self-service deletion through the interface. To request account or data deletion, contact the privacy/support address. We will process the request according to applicable law, contractual requirements, security needs, and the actual capabilities of the production system.</p></section>
+<section><h2>19. Changes to This Policy</h2><p>We may update this Privacy Policy when the service, data practices, legal requirements, or third-party providers change. The revised version will show a new effective date. Material changes should be communicated through appropriate channels where required by law.</p></section>
+<section><h2>20. Contact</h2><p>For privacy questions, data requests, or concerns, contact dev.gg.studio+penflow@gmail.com.</p></section>
+<section class="checks"><h2>Important Pre-Publication Checks</h2><ul><li>Replace the legal-entity and address placeholders.</li><li>Confirm the production Supabase project, hosting provider, storage locations, subprocessors, and applicable international transfer mechanisms.</li><li>Confirm whether Lovable error reporting is enabled in the production runtime; if yes, publish the relevant provider disclosure.</li><li>Implement a real account/data deletion workflow or document the support-based deletion workflow and operational SLA.</li><li>Add a stable public Privacy Policy URL and link it from Settings/About.</li><li>If you add analytics, advertising, payments, collaboration, AI processing, or additional third-party services, update this Policy before enabling them.</li><li>Have local counsel/privacy counsel review the final version before public launch.</li></ul></section>
+<footer>© 2026 Pen Flow. All rights reserved.</footer>
+</article>
+</main>
+</body>
+</html>
